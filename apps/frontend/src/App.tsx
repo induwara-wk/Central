@@ -1,6 +1,6 @@
 function App() {
   return (
-    <div>Central</div>
+    <div>Central Dashboard</div>
   )
 }
 
