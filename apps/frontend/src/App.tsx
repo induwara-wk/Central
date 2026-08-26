@@ -1,7 +1,5 @@
 function App() {
-  return (
-    <div>Central Dashboard</div>
-  )
+  return <div>Central</div>;
 }
 
-export default App
+export default App;
